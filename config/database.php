@@ -10,6 +10,7 @@
 //   Laragon : user root, password kosong
 // ============================================================
 
+
 mysqli_report(MYSQLI_REPORT_OFF);
 
 const DB_HOST = 'localhost';
